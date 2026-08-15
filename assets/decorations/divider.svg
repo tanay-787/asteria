@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 24" fill="none">
+  <line x1="0" y1="12" x2="160" y2="12" stroke="url(#divGradL)" stroke-width="1.5"/>
+  <!-- Diamond center ornament -->
+  <polygon points="200,6 208,12 200,18 192,12" fill="#d4af37" stroke="#fce289" stroke-width="1"/>
+  <circle cx="180" cy="12" r="2.5" fill="#9d4edd"/>
+  <circle cx="220" cy="12" r="2.5" fill="#9d4edd"/>
+  <line x1="240" y1="12" x2="400" y2="12" stroke="url(#divGradR)" stroke-width="1.5"/>
+  <defs>
+    <linearGradient id="divGradL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d4af37" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#d4af37" stop-opacity="0.8"/>
+    </linearGradient>
+    <linearGradient id="divGradR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d4af37" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#d4af37" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+</svg>

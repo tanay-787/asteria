@@ -1,0 +1,17 @@
+<!-- Target SVG / Golden Crosshair Icon -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="12" cy="12" r="10" stroke="url(#goldGrad)"/>
+  <circle cx="12" cy="12" r="6" stroke="url(#goldGrad)"/>
+  <circle cx="12" cy="12" r="2" fill="url(#goldGrad)"/>
+  <line x1="12" y1="2" x2="12" y2="5" stroke="url(#goldGrad)"/>
+  <line x1="12" y1="19" x2="12" y2="22" stroke="url(#goldGrad)"/>
+  <line x1="2" y1="12" x2="5" y2="12" stroke="url(#goldGrad)"/>
+  <line x1="19" y1="12" x2="22" y2="12" stroke="url(#goldGrad)"/>
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5d77f"/>
+      <stop offset="50%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#9a7b2c"/>
+    </linearGradient>
+  </defs>
+</svg>
